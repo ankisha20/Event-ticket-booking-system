@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:floralwhite;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+}
+
+.nav-links a:hover{
+    color:#00bcd4;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:#e0f2fe;
+    color:#2563eb;
+}
+
+.hero h1{
+    margin-bottom:10px;
+}
+
+/* Events */
+
+.events-section{
+    padding:40px;
+}
+
+.events-section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.events-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.event-card{
+    background:#ffffff;
+    width:300px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-5px);
+}
+
+.event-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.event-card h3,
+.event-card p{
+    padding:12px;
+}
+
+.event-card button{
+    margin:10px;
+    padding:10px;
+    width:90%;
+    border:none;
+    background:#7be1f3;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.event-card button:hover{
+    background:#0097a7;
+}
+
+/* Booking Form */
+
+.booking-section{
+    background:rgb(247, 240, 240);
+    padding:40px;
+}
+
+.booking-section h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+form button{
+    padding:12px;
+    border:none;
+    background:#18afd8;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:#0c394b;
+}
+
+#message{
+    text-align:center;
+    margin-top:20px;
+    font-weight:bold;
+    color:rgb(29, 126, 23);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .event-card{
+        width:100%;
+        max-width:350px;
+    }
+}
